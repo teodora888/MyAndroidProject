@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Zadatak2</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="phone">Phone</string>
+    <string name="submit">Submit</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+    <string name="homeTitle">Welcome!</string>
+    <string name="navigation_drawer_open">Open</string>
+    <string name="navigation_drawer_close">Close</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

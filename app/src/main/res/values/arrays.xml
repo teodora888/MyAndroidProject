@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="filter_options">
+       <item>All</item>
+        <item>Price &lt; 1000</item>
+        <item>Price &gt;= 1000</item>
+    </string-array>
+
+    <string-array name="sample_options">
+        <item>Option 1</item>
+        <item>Option 2</item>
+        <item>Option 3</item>
+    </string-array>
+</resources>
